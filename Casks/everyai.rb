@@ -1,6 +1,6 @@
 cask "everyai" do
-  version "0.1.0-alpha.6"
-  sha256 "e2aa80b64458f9e734e9123585467dc52729eb762610f0defcf770648942485d"
+  version "0.2.0"
+  sha256 "26f669a828b7caff60040f0c0222c8d0c0362e2a4b7b3430f744603afa09908f"
 
   url "https://github.com/xuckless/everyai-mono/releases/download/v#{version}/EveryAI-#{version}.dmg"
   name "EveryAI"
